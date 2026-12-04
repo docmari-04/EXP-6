@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Mariappan S| **Reg. No.:** |26017632|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |04/12/2026| **Batch / Section:** |26ODJ084|
 
 ---
 
@@ -47,7 +47,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-04 at 11 09 48 PM" src="https://github.com/user-attachments/assets/57df7d23-7d0c-45f6-8f1c-016b23fb0fb7" />
+
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -57,13 +58,15 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+<img width="942" height="731" alt="Screenshot 2026-12-04 231501" src="https://github.com/user-attachments/assets/846ece37-5212-4a36-8514-5dab50853cdf" />
+
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+<img width="937" height="690" alt="Screenshot 2026-12-04 231522" src="https://github.com/user-attachments/assets/efbe7324-0a26-419e-97aa-9b49264df099" />
+
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
@@ -111,7 +114,9 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### Displacement vs output voltage (positive and negative directions)
 
-*[ Paste / draw the displacement vs output voltage graph here ]*
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-04 at 11 10 37 PM" src="https://github.com/user-attachments/assets/6cf0333d-07ab-4288-bc2a-4a7b72ffb721" />
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-04 at 11 10 18 PM" src="https://github.com/user-attachments/assets/fbdf0a23-a261-45fc-a37d-ab85889c29ce" />
+
 
 **Figure 4:** LVDT characteristics
 
